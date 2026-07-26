@@ -23,3 +23,7 @@ export const googleProvider =
 
 export const githubProvider =
   new GithubAuthProvider();
+
+  console.log("MODE:", import.meta.env.MODE);
+console.log("API KEY:", import.meta.env.VITE_FIREBASE_API_KEY);
+console.log("ALL ENV:", import.meta.env);
